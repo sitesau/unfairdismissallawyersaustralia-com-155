@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1148,
+  "structure": "umbrella",
+  "slug": "unfairdismissallawyersaustralia-com-155",
+  "project": "unfair-dismissal-lawyers-beginner-guide-dbc5ccc892225e7c75dfda5",
+  "parent_t1_ref": "unfairdismissallawyersaustralia.com-007",
+  "node_role": "buffer",
+  "money_target": "unfairdismissallawyersaustralia.com.au",
+  "primary_kw": "unfair dismissal lawyers beginner guide",
+  "intended_url": "http://unfair-dismissal-lawyers-beginner-guide-dbc5ccc892225e7c75dfda5.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "105b41569110f9e4",
+  "links": [
+    {
+      "target_url": "https://vercel-cloudsites-hub.vercel.app/sites-01/unfair-dismissal-lawyers/",
+      "anchor": "the related resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
